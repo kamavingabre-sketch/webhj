@@ -1,0 +1,12 @@
+  {
+     "name": "hallo-johor-web",
+     "version": "1.0.0",
+     "type": "module",
+     "main": "web.js",
+     "scripts": {
+       "start": "node web.js"
+     },
+     "dependencies": {
+       "exceljs": "^4.4.0"
+     }
+   }
